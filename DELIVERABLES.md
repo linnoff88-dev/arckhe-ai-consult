@@ -73,7 +73,7 @@ A aplicação gera **19 documentos principais** + **5+ diagramas**, totalizando 
   - Dados & Infraestrutura
   - Tecnologia & Ferramentas
   - Talento & Habilidades
-  - Governança & Ética
+  - Governança & ética
   - Cultura & Mudança
   - Casos de Uso & Valor
 - Comparação com benchmarks da indústria
