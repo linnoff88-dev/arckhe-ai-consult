@@ -49,7 +49,7 @@ docker compose version
 cd ~
 
 # Clonar projeto
-git clone https://github.com/linnoff88-dev/AI-CONSULT.git
+git clone https://github.com/linnoff88-dev/arckhe-AI-CONSULT.git
 cd AI-CONSULT
 ```
 
