@@ -715,7 +715,7 @@ python3 -c "import os; print(os.urandom(24).hex())"
 https://github.com/linnoff88-dev/AI-CONSULT
 
 ### Issues
-https://github.com/linnoff88-dev/AI-CONSULT/issues
+https://github.com/linnoff88-dev/arckhe-AI-CONSULT/issues
 
 ### Email
 linnoff88-dev@gmail.com
