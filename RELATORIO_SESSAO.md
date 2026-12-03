@@ -1,7 +1,7 @@
 # Relatório da Sessão de Desenvolvimento - AI Consult
 
 **Data:** 2 de Dezembro de 2025
-**Repositório:** https://github.com/linnoff88-dev/arckhe-AI-CONSULT
+**Repositório:** https://github.com/linnoff88-dev/arckhe-ai-consult
 **Desenvolvedor:** Claude Code + nmaldaner
 
 ---
@@ -538,7 +538,7 @@ sh get-docker.sh
 apt install docker-compose-plugin -y
 
 # 3. Clonar projeto
-git clone https://github.com/linnoff88-dev/arckhe-AI-CONSULT.git
+git clone https://github.com/linnoff88-dev/arckhe-ai-consult.git
 cd AI-CONSULT
 
 # 4. Configurar .env
@@ -564,7 +564,7 @@ docker compose up -d
 
 ```bash
 # 1. Clonar
-git clone https://github.com/linnoff88-dev/arckhe-AI-CONSULT.git
+git clone https://github.com/linnoff88-dev/arckhe-ai-consult.git
 cd AI-CONSULT
 
 # 2. Setup
@@ -712,10 +712,10 @@ python3 -c "import os; print(os.urandom(24).hex())"
 ## 📞 Suporte e Contato
 
 ### Repositório
-https://github.com/linnoff88-dev/arckhe-AI-CONSULT
+https://github.com/linnoff88-dev/arckhe-ai-consult
 
 ### Issues
-https://github.com/linnoff88-dev/arckhe-AI-CONSULT/issues
+https://github.com/linnoff88-dev/arckhe-ai-consult/issues
 
 ### Email
 linnoff88-dev@gmail.com

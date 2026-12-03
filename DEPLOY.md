@@ -49,7 +49,7 @@ docker compose version
 cd ~
 
 # Clonar projeto
-git clone https://github.com/linnoff88-dev/arckhe-AI-CONSULT.git
+git clone https://github.com/linnoff88-dev/arckhe-ai-consult.git
 cd AI-CONSULT
 ```
 
@@ -225,7 +225,7 @@ nano /root/backup-ai-consult.sh
 Adicione:
 ```bash
 #!/bin/bash
-tar -czf /root/backups/ai-consult-$(date +%Y%m%d).tar.gz -C /root arckhe-AI-CONSULT/output
+tar -czf /root/backups/ai-consult-$(date +%Y%m%d).tar.gz -C /root arckhe-ai-consult/output
 find /root/backups -name "ai-consult-*.tar.gz" -mtime +7 -delete
 ```
 
@@ -277,7 +277,7 @@ docker compose up -d
 docker system prune -a
 
 # Limpar arquivos de output antigos
-cd ~/arckhe-AI-CONSULT/output
+cd ~/arckhe-ai-consult/output
 rm -rf empresa-antiga/
 ```
 
@@ -311,7 +311,7 @@ docker stats
 
 ```bash
 # Editar arquivo .env
-nano ~/arckhe-AI-CONSULT/.env
+nano ~/arckhe-ai-consult/.env
 
 # Altere:
 APP_USERNAME=seu-usuario-unico
@@ -378,5 +378,5 @@ systemctl start fail2ban
 
 Em caso de problemas:
 1. Verificar logs: `docker compose logs -f`
-2. Consultar issues no GitHub: https://github.com/linnoff88-dev/arckhe-AI-CONSULT/issues
+2. Consultar issues no GitHub: https://github.com/linnoff88-dev/arckhe-ai-consult/issues
 3. Revisar documentação: README.md e CLAUDE.md
