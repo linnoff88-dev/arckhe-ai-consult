@@ -1,4 +1,4 @@
-[![arckhe-ai-consult — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ai-consult/)
+[![arckhe-ai-consult — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ai-consult/docs/)
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3.9+-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
